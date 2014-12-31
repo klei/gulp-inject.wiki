@@ -1,4 +1,4 @@
-## Clarifying injected paths
+## Default behavior
 
 By default `gulp-inject` only removes each source file's `cwd` from their respective paths before injecting them. When doing so `gulp-inject` only matches the full `cwd` path, so trying to inject `gulp.src('../../folder/**/*.js')` will inject full paths for each source file, because their paths no longer contain the full `cwd` path. If one really wants to inject files from a folder higher up in the directory tree a better option is to use `gulp.src`'s `cwd` option or `gulp-inject`'s `relative` option (see below).
 
