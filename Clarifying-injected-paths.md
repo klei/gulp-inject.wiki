@@ -49,7 +49,7 @@ gulp.src('./src/index.html')
 
 ```javascript
 gulp.src('./src/index.html')
-  .pipe(inject(gulp.src('./src/**/*.js', {read: false}), {relative: true})
+  .pipe(inject(gulp.src('./src/**/*.js', {read: false}, {relative: true}))
   .pipe(gulp.dest('./dist'));
 ```
 
@@ -59,6 +59,6 @@ gulp.src('./src/index.html')
 
 ```javascript
 gulp.src('./src/index.html')
-  .pipe(inject(gulp.src('./src/**/*.js', {read: false}), {ignorePath: 'src'})
+  .pipe(inject(gulp.src('./src/**/*.js', {read: false}, {ignorePath: 'src'}))
   .pipe(gulp.dest('./dist'));
 ```
