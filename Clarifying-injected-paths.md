@@ -18,7 +18,7 @@ And a gulp task like this:
 
 ```javascript
 gulp.src('./src/index.html')
-  .pipe(inject(gulp.src('./src/**/*.js', {read: false}))
+  .pipe(inject(gulp.src('./src/**/*.js', {read: false})))
   .pipe(gulp.dest('./dist'));
 ```
 
