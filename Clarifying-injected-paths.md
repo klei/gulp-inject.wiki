@@ -39,7 +39,7 @@ If one wants to remove the `/src` part from the injected paths there's three way
 
 ```javascript
 gulp.src('./src/index.html')
-  .pipe(inject(gulp.src('./**/*.js', {read: false, cwd: __dirname + '/src'}))
+  .pipe(inject(gulp.src('./**/*.js', {read: false, cwd: __dirname + '/src'})))
   .pipe(gulp.dest('./dist'));
 ```
 
